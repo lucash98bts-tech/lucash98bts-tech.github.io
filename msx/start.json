@@ -1,1 +1,5 @@
-{"name":"LA Entretenimento","version":"0.0.1","parameter":"content:{PREFIX}{SERVER}/msx/content.json"}
+{
+  "name": "LA Entretenimento",
+  "version": "0.1.4",
+  "parameter": "content:request:interaction:init@https://project--cf6bcfbf-2bff-4da0-9e03-5235608b456e-dev.lovable.app/api/public/msx/plugin.html"
+}
