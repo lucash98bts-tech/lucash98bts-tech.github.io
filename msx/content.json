@@ -1,0 +1,1 @@
+{"type":"list","headline":"LA Entretenimento - Teste","template":{"type":"separate","layout":"0,0,4,4","color":"msx-glass","icon":"live-tv"},"items":[{"title":"Abrir teste","action":"link:{PREFIX}{SERVER}/teste.html"}]}
